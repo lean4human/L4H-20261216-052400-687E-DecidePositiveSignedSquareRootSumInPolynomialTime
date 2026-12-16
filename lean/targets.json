@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ade679b413135343ce76a45528a1a64633af7fef63cbab8c713f5e58492eb1b7",
-      "source": {
-        "revision": "68168bc1d0817b570db5ed0d532ab9d07087c552",
-        "path": "README.md",
-        "sha256": "1c62d20f91d07b8c8189be4042b455c822f972111d0a1eb3cb111cc36b486b4f",
-        "authors": [
-          "Nikhil Balaji",
-          "Samir Datta"
-        ],
-        "locator": "USSR is in P/poly, arXiv:2310.19335v2, Section 1, opening paragraph, signed SSR and its conjectured membership in P.",
-        "prior_credit": "Balaji and Datta provide the selected explicit signed formulation and record its conjectured membership in P. Gaillard and Jindal give the same strict decision as Problem 1 earlier in 2023 and cite Malajovich for the polynomial-time hypothesis. Garey, Graham and Johnson give the integer-threshold antecedent."
-      },
       "reading": {
         "en": {
           "statement": "Given positive integers $a_1,\\ldots,a_k$ and signs $\\delta_1,\\ldots,\\delta_k$, does a deterministic Turing machine decide whether\n$$\n\\sum_{i=1}^k \\delta_i\\sqrt{a_i} > 0\n$$\nin time polynomial in the total binary input length? The same machine and a fixed polynomial must work for all inputs.",
@@ -36,7 +23,44 @@
           "title": "有符号平方根和问题",
           "value": "该目标固定了比较两组平方根和的有符号判定，明确了相等时的处理。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "零和返回否。空输入和非法字串返回否。单和的正整数阈值用它的平方对应的根表示，精确保留等号。",
+        "correspondence": {
+          "conclusion": "闭合命题要求存在一台确定型图灵机，按全部输入位长的一个固定多项式统一决定严格正性。",
+          "correspondence": "冻结正文双语均保留输入、关系方向和边界。语法在多项式时间内可往返转换，单带和标准确定型多带模型保留同一个 P 成员资格问题。",
+          "definitions": "每项编码为一个符号位和一个可独立确定终点的二进制块。实数语义使用自然数嵌入、非负实平方根及逐项加总。",
+          "hypotheses": "有限非空正整数列表和同长符号列表允许所有取值及重复项。坏格式位串在定义的语言之外。",
+          "reviewer": "site-review-GlTMTUQpWTeBjtcHGa9L3USgxw8bJSaY9Q4O-ybTF7o",
+          "scope": "审核适用于一般二进制有符号 SSR 及其与双和判断的等价性。原论文定理 1 的范围是一元受限版本及非一致建议算法。",
+          "source_statement": "arXiv:2310.19335v2 第 1 节首段给出正整数、逐项正负号与严格正性，并明确记载属于 P 的猜想。Gaillard 与 Jindal 的固定版问题 1 给出同一判定。"
+        },
+        "dependencies": "针对当前摘要做文本和数学语义审核。机器定义来自 DACD，输入编码、带操作及实平方根来自固定 Mathlib。",
+        "domains": "逐项使用正整数与布尔符号，允许任意有限项数和重复值。正项或负项的一侧可以为空。",
+        "evidence": {
+          "audit_sha256": "c12aeb5fd2da55416197af84fb55d17da15c561dc8e1308d64c5bbc3e0f9b240",
+          "owner_pull_request": 1,
+          "proposal_sha256": "82558b1c2119eae5f78f3a355271dec1926e48af4bb26f8c51d86a3f94ef9b6d"
+        },
+        "nonvacuity": "正根一、负根一以及正根四减正根四给出接受、拒绝和恰好相等的合法实例。",
+        "preparer": "site-publication-68168bc1d0817b570db5ed0d532ab9d07087c552",
+        "reviewer": "site-review-GlTMTUQpWTeBjtcHGa9L3USgxw8bJSaY9Q4O-ybTF7o",
+        "source_sha256": "1c62d20f91d07b8c8189be4042b455c822f972111d0a1eb3cb111cc36b486b4f",
+        "target_digest": "ade679b413135343ce76a45528a1a64633af7fef63cbab8c713f5e58492eb1b7"
+      },
+      "source": {
+        "authors": [
+          "Nikhil Balaji",
+          "Samir Datta"
+        ],
+        "locator": "USSR is in P/poly, arXiv:2310.19335v2, Section 1, opening paragraph, signed SSR and its conjectured membership in P.",
+        "path": "README.md",
+        "prior_credit": "Balaji and Datta provide the selected explicit signed formulation and record its conjectured membership in P. Gaillard and Jindal give the same strict decision as Problem 1 earlier in 2023 and cite Malajovich for the polynomial-time hypothesis. Garey, Graham and Johnson give the integer-threshold antecedent.",
+        "revision": "68168bc1d0817b570db5ed0d532ab9d07087c552",
+        "sha256": "1c62d20f91d07b8c8189be4042b455c822f972111d0a1eb3cb111cc36b486b4f"
+      },
+      "state": "ready",
+      "target_digest": "ade679b413135343ce76a45528a1a64633af7fef63cbab8c713f5e58492eb1b7"
     }
   }
 }
