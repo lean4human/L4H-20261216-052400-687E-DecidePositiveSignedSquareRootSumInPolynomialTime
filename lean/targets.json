@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-052400-687E-DecidePositiveSignedSquareRootSumInPolynomialTime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ade679b413135343ce76a45528a1a64633af7fef63cbab8c713f5e58492eb1b7",
+      "source": {
+        "revision": "70552526b04225d7e90dd2bec3b76a58548c080f",
+        "path": "README.md",
+        "sha256": "63c2f63b72fdf83909320576010515a90e8efafc53f9bb250710c9f9e1ccab4d",
+        "authors": [
+          "Nikhil Balaji",
+          "Samir Datta"
+        ],
+        "locator": "USSR is in P/poly, arXiv:2310.19335v2, Section 1, opening paragraph, signed SSR and its conjectured membership in P.",
+        "prior_credit": "Balaji and Datta provide the selected explicit signed formulation and record its conjectured membership in P. Gaillard and Jindal give the same strict decision as Problem 1 earlier in 2023 and cite Malajovich for the polynomial-time hypothesis. Garey, Graham and Johnson give the integer-threshold antecedent."
+      },
+      "reading": {
+        "en": {
+          "statement": "Given positive integers $a_1,\\ldots,a_k$ and signs $\\delta_1,\\ldots,\\delta_k$, does a deterministic Turing machine decide whether\n$$\n\\sum_{i=1}^k \\delta_i\\sqrt{a_i} > 0\n$$\nin time polynomial in the total binary input length? The same machine and a fixed polynomial must work for all inputs.",
+          "title": "The Signed Sum of Square Roots Problem",
+          "value": "The target fixes the signed decision for comparing two unrestricted input lists of radicals, including the treatment of equality."
+        },
+        "zh": {
+          "statement": "给定正整数 $a_1,\\ldots,a_k$ 和符号 $\\delta_1,\\ldots,\\delta_k$，是否存在一台确定型图灵机，能在总二进制输入位长的多项式时间内判定\n$$\n\\sum_{i=1}^k \\delta_i\\sqrt{a_i} > 0\n$$\n是否成立？同一台机器和同一个固定多项式须适用于所有输入。",
+          "title": "有符号平方根和问题",
+          "value": "该目标固定了比较两组平方根和的有符号判定，明确了相等时的处理。"
+        }
+      }
+    }
+  }
 }
